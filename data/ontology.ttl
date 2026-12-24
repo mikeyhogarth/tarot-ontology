@@ -73,14 +73,14 @@ tarot:MinorArcanaCard a owl:Class ;
 tarot:CourtCard a owl:Class ;
     rdfs:isDefinedBy <https://w3id.org/taro/ontology> ;
     rdfs:subClassOf tarot:MinorArcanaCard ;
-    rdfs:label "Court card"@en ;
+    rdfs:label "Court Card"@en ;
     rdfs:comment "A court card of a suit, typically named Page, Knight, Queen and King (decks may use other names)."@en ;
     vann:example "rws:QueenOfCups a tarot:CourtCard ; tarot:hasSuit tarot:Cups ; tarot:hasRank tarot:Queen ." .
 
 tarot:PipCard a owl:Class ;
     rdfs:isDefinedBy <https://w3id.org/taro/ontology> ;
     rdfs:subClassOf tarot:MinorArcanaCard ;
-    rdfs:label "Pip card"@en ;
+    rdfs:label "Pip Card"@en ;
     rdfs:comment "A numbered card of a suit, Ace to Ten."@en ;
     vann:example "rws:TwoOfCups a tarot:PipCard ; tarot:hasSuit tarot:Cups ; tarot:hasRank tarot:Two ." .
 
